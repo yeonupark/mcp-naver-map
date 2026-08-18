@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/yeonupark-mcp-naver-map-badge.png)](https://mseep.ai/app/yeonupark-mcp-naver-map)
+
 # MCP-NAVER-Map
 **MCP-NAVER-Location** is an MCP server that integrates with Naver Cloud's **Geolocation API** and **Directions15 API** to provide IP-based location lookup and route finding capabilities.
 
